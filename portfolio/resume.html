@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elvis Gisore — Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <style>
+        /* Resume-specific layout */
+        .resume-body {
+            max-width: 900px;
+            margin: 40px auto;
+            background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(248,250,252,0.95));
+            backdrop-filter: blur(20px);
+            border-radius: 28px;
+            padding: 48px 56px;
+            box-shadow: 0 30px 80px rgba(15,23,42,0.12);
+            border: 1px solid rgba(255,255,255,0.7);
+            color: #0f172a;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* --- ITALIC STYLING --- */
+        .resume-title,
+        .resume-contact,
+        .resume-entry-sub,
+        .resume-entry-desc,
+        .resume-entry-desc ul,
+        .resume-skill-tag {
+            font-style: italic;
+        }
+
+        .resume-header {
+            display: flex; justify-content: space-between; align-items: flex-start;
+            padding-bottom: 24px; border-bottom: 2px solid #e2e8f0; margin-bottom: 28px;
+        }
+        .resume-name { font-size: 36px; font-weight: 800; letter-spacing: -1px; margin: 0; font-style: normal; }
+        .resume-title { font-size: 16px; color: #3b82f6; font-weight: 500; margin-top: 4px; }
+        .resume-contact { text-align: right; font-size: 13px; color: #475569; line-height: 1.8; font-weight: 400;}
+        .resume-contact a { color: #3b82f6; text-decoration: none; }
+        .resume-contact i { width: 18px; color: #3b82f6; margin-right: 6px; font-style: normal;}
+
+        .resume-section { margin-bottom: 28px; }
+        .resume-section-title {
+            font-size: 13px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 1.5px; color: #3b82f6; margin-bottom: 14px;
+            padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; font-style: normal;
+        }
+        .resume-entry { margin-bottom: 18px; }
+        .resume-entry-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+        .resume-entry-title { font-size: 16px; font-weight: 700; color: #0f172a; margin-bottom: 2px; font-style: normal;}
+        .resume-entry-date { font-size: 13px; color: #64748b; font-weight: 500; font-style: italic;}
+        .resume-entry-sub { font-size: 14px; color: #3b82f6; font-weight: 500; margin-bottom: 6px; }
+        .resume-entry-desc { font-size: 14px; color: #475569; line-height: 1.6; font-weight: 400;}
+        .resume-entry-desc ul { margin: 6px 0 0 18px; padding: 0; }
+        .resume-entry-desc li { margin-bottom: 4px; }
+
+        .resume-skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+        .resume-skill-group h4 { font-size: 14px; font-weight: 700; color: #0f172a; margin-bottom: 8px; font-style: normal;}
+        .resume-skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+        .resume-skill-tag {
+            padding: 4px 12px; background: rgba(59,130,246,0.1); color: #1d4ed8;
+            border-radius: 20px; font-size: 12px; font-weight: 500; border: 1px solid rgba(59,130,246,0.2);
+        }
+
+        .resume-download-bar {
+            position: fixed; top: 20px; right: 20px; z-index: 100;
+            display: flex; gap: 10px;
+        }
+        .resume-btn {
+            padding: 12px 22px; border-radius: 50px; border: none;
+            font-weight: 600; font-size: 14px; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 8px;
+            transition: all 0.3s ease; text-decoration: none;
+        }
+        .resume-btn.primary { background: #3b82f6; color: white; box-shadow: 0 6px 20px rgba(59,130,246,0.35); }
+        .resume-btn.primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(59,130,246,0.45); }
+        .resume-btn.secondary { background: white; color: #0f172a; border: 1px solid #e2e8f0; }
+        .resume-btn.secondary:hover { background: #f8fafc; }
+
+        @media print {
+            body { background: white !important; }
+            .bg-blobs, .sidebar, .resume-download-bar { display: none !important; }
+            .resume-body { box-shadow: none; border: none; margin: 0; padding: 24px; }
+            .app-container { display: block; }
+        }
+        @media (max-width: 768px) {
+            .resume-body { padding: 28px 24px; margin: 20px; }
+            .resume-header { flex-direction: column; gap: 16px; }
+            .resume-contact { text-align: left; }
+            .resume-skills-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="resume-download-bar">
+        <a href="index.html" class="resume-btn secondary"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+        <button class="resume-btn primary" onclick="window.print()"><i class="fas fa-file-pdf"></i> Download PDF</button>
+    </div>
+
+    <div class="app-container">
+        <div class="resume-body">
+
+            <!-- HEADER -->
+            <div class="resume-header">
+                <div>
+                    <h1 class="resume-name">Elvis Gisore</h1>
+                    <div class="resume-title">Full Stack Developer & Web Designer</div>
+                </div>
+                <div class="resume-contact">
+                    <div><i class="fas fa-envelope"></i> <a href="mailto:gisore14@gmail.com">gisore14@gmail.com</a></div>
+                    <div><i class="fas fa-phone"></i> +254 759 530 642</div>
+                    <div><i class="fas fa-map-marker-alt"></i> Kenya</div>
+                    <div><i class="fab fa-github"></i> <a href="https://github.com/alvez-sparta" target="_blank">github.com/alvez-sparta</a></div>
+                    <div><i class="fab fa-linkedin-in"></i> <a href="https://linkedin.com/in/alvez-sparta" target="_blank">linkedin.com/in/alvez-sparta</a></div>
+                </div>
+            </div>
+
+            <!-- SUMMARY -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-user" style="margin-right:6px;"></i>Professional Summary</div>
+                <p class="resume-entry-desc">
+                    Passionate Full Stack Developer and Web Designer based in Kenya with 1+ year of professional experience and 50+ completed projects. Specialized in building secure, scalable, and visually stunning web applications — from database architecture to pixel-perfect UI. Proven track record delivering solutions for healthcare, e-commerce, SaaS, and creative industries. Strong blend of software engineering and hardware troubleshooting skills.
+                </p>
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-briefcase" style="margin-right:6px;"></i>Professional Experience</div>
+
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Software & Hardware Engineer</div>
+                        <div class="resume-entry-date">2025 – Present</div>
+                    </div>
+                    <div class="resume-entry-sub">The Nairobi Hospital · On-site</div>
+                    <div class="resume-entry-desc">
+                        <ul>
+                            <li>Developed and deployed a Hospital Management System streamlining patient records, billing, and appointment scheduling.</li>
+                            <li>Maintained medical hardware and optimized network infrastructure for patient data security.</li>
+                            <li>Reduced patient check-in time by approximately 40% through digital workflow automation.</li>
+                            <li>Implemented role-based access controls for doctors, nurses, and administrators.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Full Stack Developer</div>
+                        <div class="resume-entry-date">2024 – 2025</div>
+                    </div>
+                    <div class="resume-entry-sub">TechNova Solutions · Remote</div>
+                    <div class="resume-entry-desc">
+                        <ul>
+                            <li>Built a scalable e-commerce platform with secure M-Pesa and card payment integration.</li>
+                            <li>Implemented real-time inventory tracking and an admin analytics dashboard.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Web Designer & Developer</div>
+                        <div class="resume-entry-date">2024</div>
+                    </div>
+                    <div class="resume-entry-sub">CloudSync Digital · Freelance</div>
+                    <div class="resume-entry-desc">
+                        <ul>
+                            <li>Designed and developed a high-performance creative agency portfolio with custom GSAP animations and a headless CMS.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Frontend Developer</div>
+                        <div class="resume-entry-date">2024</div>
+                    </div>
+                    <div class="resume-entry-sub">PixelCraft Studios · Contract</div>
+                    <div class="resume-entry-desc">
+                        <ul>
+                            <li>Engineered a Property Listing Hub integrating Mapbox for location-based search and virtual tour capabilities.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Backend Developer</div>
+                        <div class="resume-entry-date">2024</div>
+                    </div>
+                    <div class="resume-entry-sub">DataStream Innovations · Remote</div>
+                    <div class="resume-entry-desc">
+                        <ul>
+                            <li>Architected TaskFlow Collaboration SaaS with real-time WebSocket chat and role-based Kanban boards.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SKILLS -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-code" style="margin-right:6px;"></i>Technical Skills</div>
+                <div class="resume-skills-grid">
+                    <div class="resume-skill-group">
+                        <h4>Frontend</h4>
+                        <div class="resume-skill-tags">
+                            <span class="resume-skill-tag">HTML5</span>
+                            <span class="resume-skill-tag">CSS3</span>
+                            <span class="resume-skill-tag">JavaScript (ES6+)</span>
+                            <span class="resume-skill-tag">React</span>
+                            <span class="resume-skill-tag">Vue.js</span>
+                            <span class="resume-skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="resume-skill-group">
+                        <h4>Backend</h4>
+                        <div class="resume-skill-tags">
+                            <span class="resume-skill-tag">Node.js</span>
+                            <span class="resume-skill-tag">PHP</span>
+                            <span class="resume-skill-tag">MySQL</span>
+                            <span class="resume-skill-tag">MongoDB</span>
+                            <span class="resume-skill-tag">REST APIs</span>
+                            <span class="resume-skill-tag">Express.js</span>
+                        </div>
+                    </div>
+                    <div class="resume-skill-group">
+                        <h4>Tools & DevOps</h4>
+                        <div class="resume-skill-tags">
+                            <span class="resume-skill-tag">Git / GitHub</span>
+                            <span class="resume-skill-tag">VS Code</span>
+                            <span class="resume-skill-tag">XAMPP</span>
+                            <span class="resume-skill-tag">Postman</span>
+                            <span class="resume-skill-tag">Figma</span>
+                        </div>
+                    </div>
+                    <div class="resume-skill-group">
+                        <h4>Other</h4>
+                        <div class="resume-skill-tags">
+                            <span class="resume-skill-tag">UI/UX Design</span>
+                            <span class="resume-skill-tag">Hardware Repair</span>
+                            <span class="resume-skill-tag">Networking</span>
+                            <span class="resume-skill-tag">WordPress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EDUCATION -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-graduation-cap" style="margin-right:6px;"></i>Education</div>
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">PC Kinyanjui Technical Training Institute</div>
+                        <div class="resume-entry-date">Completed</div>
+                    </div>
+                    <div class="resume-entry-sub">Information Communication Technology (ICT) & Software Development</div>
+                    <div class="resume-entry-desc">Comprehensive training in software development, networking fundamentals, database management, and IT support systems.</div>
+                </div>
+            </div>
+
+            <!-- CERTIFICATIONS -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-certificate" style="margin-right:6px;"></i>Certifications</div>
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">Full Stack Web Development</div>
+                        <div class="resume-entry-date">Professional Certification</div>
+                    </div>
+                    <div class="resume-entry-desc">Modern web development frameworks, RESTful API design, and production deployment best practices.</div>
+                </div>
+                <div class="resume-entry">
+                    <div class="resume-entry-header">
+                        <div class="resume-entry-title">UI/UX Design Fundamentals</div>
+                        <div class="resume-entry-date">Design Certification</div>
+                    </div>
+                    <div class="resume-entry-desc">User-centered design principles, wireframing, prototyping with Figma, and responsive design patterns.</div>
+                </div>
+            </div>
+
+            <!-- SELECTED PROJECTS -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-folder" style="margin-right:6px;"></i>Selected Projects (50+ total)</div>
+                <div class="resume-entry">
+                    <div class="resume-entry-title">Hospital Management System</div>
+                    <div class="resume-entry-sub">PHP · MySQL · JavaScript</div>
+                    <div class="resume-entry-desc">Centralized digital platform for patient records, billing, and appointment scheduling — deployed at The Nairobi Hospital.</div>
+                </div>
+                <div class="resume-entry">
+                    <div class="resume-entry-title">E-Commerce Platform with M-Pesa Integration</div>
+                    <div class="resume-entry-sub">React · Node.js · MongoDB</div>
+                    <div class="resume-entry-desc">Full-stack storefront with secure mobile money payments, real-time inventory, and admin analytics.</div>
+                </div>
+                <div class="resume-entry">
+                    <div class="resume-entry-title">TaskFlow Collaboration SaaS</div>
+                    <div class="resume-entry-sub">Node.js · Socket.io · PostgreSQL</div>
+                    <div class="resume-entry-desc">Real-time project management tool with Kanban boards, live chat, and role-based permissions.</div>
+                </div>
+                <div class="resume-entry">
+                    <div class="resume-entry-title">Property Listing Hub</div>
+                    <div class="resume-entry-sub">React · Mapbox · Node.js</div>
+                    <div class="resume-entry-desc">Real estate platform with location-based search, virtual tours, and agent analytics dashboard.</div>
+                </div>
+            </div>
+
+            <!-- LANGUAGES -->
+            <div class="resume-section">
+                <div class="resume-section-title"><i class="fas fa-language" style="margin-right:6px;"></i>Languages</div>
+                <div class="resume-entry-desc">English (Fluent) · Swahili (Native)</div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

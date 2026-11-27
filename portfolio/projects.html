@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | Elvis Gisore</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <aside class="sidebar">
+    <!-- Header -->
+    <div class="logo hero-anim" style="--d:.05s">
+        <div class="logo-icon"><i class="fas fa-cloud"></i></div>
+        <div class="logo-text">Aether<span>Portfolio</span></div>
+    </div>
+
+    <!-- Availability Status Badge -->
+    <div class="status-badge hero-anim" style="--d:.1s">
+        <span class="status-dot"></span> Available for freelance
+    </div>
+
+    <!-- Main Navigation -->
+    <ul class="nav-menu">
+        <li class="hero-anim" style="--d:.15s"><a href="index.html" class="nav-link"><i class="fas fa-th-large"></i> Dashboard</a></li>
+        <li class="hero-anim" style="--d:.25s"><a href="index.html#about" class="nav-link"><i class="fas fa-user"></i> About Me</a></li>
+        <li class="hero-anim" style="--d:.35s"><a href="projects.html" class="nav-link active"><i class="fas fa-folder"></i> Projects</a></li>
+        
+        <!-- LINKED RESUME BUTTON -->
+        <li class="hero-anim" style="--d:.45s"><a href="resume.html" class="nav-link resume-link"><i class="fas fa-file-pdf"></i> Resume / CV</a></li>
+        
+        <li class="hero-anim" style="--d:.55s"><a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+    
+    <!-- Social Icons -->
+    <div class="sidebar-socials hero-anim" style="--d:.7s">
+        <a href="https://github.com/alvez-sparta" target="_blank" class="social-icon github"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/alvez-sparta" target="_blank" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://twitter.com/alvez_sparta" target="_blank" class="social-icon x-twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/alvez.sparta" target="_blank" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/alvez.sparta" target="_blank" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+    </div>
+</aside>
+        <main class="main-content">
+            <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Dashboard</a>
+
+            <div class="section-header">
+                <div>
+                    <h1 class="hero-title">Project Case Studies</h1>
+                    <p class="hero-subtitle">Deep dive into the problems I solve and the solutions I build.</p>
+                </div>
+            </div>
+
+            <!-- Project 1 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-discovery" style="margin-bottom: 10px; display: inline-block;">Healthcare</span>
+                        <h2 class="detail-title">Hospital Management System</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Built during my tenure at The Nairobi Hospital.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/hospital-management" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80" alt="Hospital System" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>The hospital relied on manual, paper-based records. This led to lost patient files, slow check-in processes, and difficulty in tracking billing and inventory across different departments.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>I developed a centralized, secure digital database. It streamlined patient registration, automated billing, and provided doctors with instant access to medical histories, reducing check-in time by 40%.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Real-time patient record tracking and history logs.</li>
+                        <li>Automated appointment scheduling and reminders.</li>
+                        <li>Secure role-based access for doctors, nurses, and admins.</li>
+                        <li>Integrated pharmacy inventory management.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-dev" style="margin-bottom: 10px; display: inline-block;">E-Commerce</span>
+                        <h2 class="detail-title">Full-Stack E-Commerce Platform</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">A scalable storefront for local businesses.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/ecommerce-platform" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80" alt="E-Commerce" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Local retailers lacked a robust online presence. Existing platforms were either too expensive or lacked integration with local payment gateways like M-Pesa, limiting their market reach.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Built a custom, high-performance e-commerce platform using React and Node.js. It features a seamless checkout experience, real-time stock management, and secure mobile money integration.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Dynamic product catalog with advanced filtering.</li>
+                        <li>Secure user authentication and order tracking.</li>
+                        <li>Admin dashboard for sales analytics and inventory.</li>
+                        <li>Mobile-responsive design optimized for all devices.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-qa" style="margin-bottom: 10px; display: inline-block;">Web Design</span>
+                        <h2 class="detail-title">Creative Agency Portfolio & CMS</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">High-performance site with custom animations.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/agency-portfolio" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80" alt="Creative Agency" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Creative agencies need visually stunning websites to attract clients, but heavy animations often ruin page load speeds and SEO rankings. They also needed a way to update content without coding.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Designed a lightweight, GSAP-animated frontend paired with a custom-built Content Management System (CMS). It delivers 100/100 Lighthouse performance scores while allowing non-technical staff to edit text and images.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Buttery-smooth scroll animations and 3D interactions.</li>
+                        <li>Custom CMS for easy blog and portfolio updates.</li>
+                        <li>Optimized image loading and lazy-rendering.</li>
+                        <li>SEO-optimized architecture and semantic HTML.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-dev" style="margin-bottom: 10px; display: inline-block;">Real Estate</span>
+                        <h2 class="detail-title">Property Listing Hub</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Connecting buyers, renters, and agents seamlessly.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/property-hub" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80" alt="Real Estate" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Property listings were fragmented across multiple sites with poor user experiences. Users struggled to filter by specific neighborhood amenities, and agents lacked tools to track viewer engagement.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Built a unified platform integrating Mapbox for location-based searching. It includes a dedicated agent portal for uploading virtual tours and viewing analytics on how long users spend on their listings.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Interactive Mapbox integration with custom property pins.</li>
+                        <li>360-degree virtual tour embedding and viewing.</li>
+                        <li>Advanced filtering (price, amenities, proximity to schools).</li>
+                        <li>Agent dashboard with lead tracking and view analytics.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-discovery" style="margin-bottom: 10px; display: inline-block;">SaaS</span>
+                        <h2 class="detail-title">TaskFlow Collaboration</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Streamlining remote team productivity.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/taskflow-saas" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1200&q=80" alt="SaaS" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Remote teams were losing context switching between email, chat apps, and task managers. Asynchronous communication led to delayed project deliveries and misaligned priorities.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Developed a centralized workspace combining Kanban boards with real-time WebSocket chat. Context is kept intact by allowing users to chat directly inside specific task cards.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Drag-and-drop Kanban boards with custom workflow states.</li>
+                        <li>Real-time chat powered by Socket.io integrated into tasks.</li>
+                        <li>Granular role-based permissions (Admin, Member, Viewer).</li>
+                        <li>Automated email and in-app notifications for deadlines.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-qa" style="margin-bottom: 10px; display: inline-block;">EdTech</span>
+                        <h2 class="detail-title">E-Learning Portal</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Accessible education for low-bandwidth areas.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/elearning-portal" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80" alt="EdTech" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Students in remote areas lacked access to structured digital learning. Standard LMS platforms were too heavy, consuming too much data and failing to load on older mobile devices.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Engineered a highly optimized, lightweight LMS using vanilla JS and PHP. It features adaptive bitrate video streaming and allows students to download text materials for offline reading.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Adaptive video streaming optimized for 3G/4G networks.</li>
+                        <li>Offline mode for reading PDFs and taking text-based quizzes.</li>
+                        <li>Automated progress tracking and certificate generation.</li>
+                        <li>Lightweight architecture scoring 98+ on Lighthouse.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-dev" style="margin-bottom: 10px; display: inline-block;">Hospitality</span>
+                        <h2 class="detail-title">Smart Restaurant OS</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Digitizing the dining experience.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/restaurant-os" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Restaurant" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Restaurants suffered from high wait times and frequent order errors during peak hours. Waiters were overwhelmed, and the kitchen struggled to prioritize tickets manually.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Created a contactless ordering system. Customers scan a QR code at the table, browse a dynamic digital menu, and place orders that instantly appear on a Kitchen Display System (KDS).</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Dynamic QR-code menu generation with daily specials.</li>
+                        <li>Real-time Kitchen Display System (KDS) with order queuing.</li>
+                        <li>Integrated payment gateway for seamless table checkout.</li>
+                        <li>Inventory deduction automatically triggered by orders.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 8 -->
+            <div class="glass-card case-study-card tilt-card">
+                <div class="detail-header">
+                    <div>
+                        <span class="project-tag tag-discovery" style="margin-bottom: 10px; display: inline-block;">FinTech</span>
+                        <h2 class="detail-title">Finance Tracker Pro</h2>
+                        <p style="color: var(--text-muted); margin-top: 8px;">Visualizing personal wealth and habits.</p>
+                    </div>
+                    <div class="detail-links">
+                        <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="link-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/alvez-sparta/finance-tracker" target="_blank" rel="noopener noreferrer" class="link-btn secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                <div class="case-study-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="FinTech" class="case-study-img">
+                </div>
+                <div class="detail-grid">
+                    <div class="info-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> The Problem</h4>
+                        <p>Most budgeting apps were either too complex for casual users or lacked deep data visualization. Users struggled to understand their spending habits and stick to monthly budgets.</p>
+                    </div>
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                        <p>Built a clean, intuitive dashboard using Chart.js. It automatically categorizes transactions and provides visual insights, helping users identify spending leaks and set realistic savings goals.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4><i class="fas fa-star"></i> Key Features</h4>
+                    <ul class="feature-list">
+                        <li>Interactive Chart.js graphs for spending breakdowns.</li>
+                        <li>Automated transaction categorization using regex rules.</li>
+                        <li>Customizable monthly budgets with overspend alerts.</li>
+                        <li>CSV and PDF export for financial reporting.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        const tiltCards = document.querySelectorAll('.tilt-card');
+        tiltCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = ((y - centerY) / centerY) * -3; 
+                const rotateY = ((x - centerX) / centerX) * 3;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.01, 1.01, 1.01)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale3d(1, 1, 1)';
+            });
+        });
+    </script>
+</body>
+</html>
